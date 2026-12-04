@@ -11,8 +11,18 @@ PHP, flutter, appropriate simulator.
 
 Open terminal and navigate to root folder.
 
-Start server: 
+Start server:
+
 `php -S localhost:8080 -t backend/public backend/public/index.php`
 
-Run app: 
+Run app:
+
 `flutter run -d "iPhone 18 Pro"`
+
+## Testing API
+
+API can be tested using Postman.
+
+`GET localhost:8080/api/classes`
+
+`GET localhost:8080/api/users/demo-user-1`
